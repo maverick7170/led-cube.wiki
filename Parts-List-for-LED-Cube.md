@@ -1,3 +1,6 @@
+
+<img align="middle" src="https://github.com/maverick7170/led-cube/blob/assets/wiki/led_cube_parts.jpg" width="500">
+
 The following is a list of parts needed to build a physical LED Cube used with a Raspberry Pi. There are several similar designs on the internet, feel free to adjust to match your needs!
 
 # Required Components
